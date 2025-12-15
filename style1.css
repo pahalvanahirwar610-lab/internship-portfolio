@@ -1,0 +1,157 @@
+:root {
+  --primary: #0ea5e9;
+  --background: #f9f9f9;
+  --text: #333;
+  --accent: #e0f2fe;
+  --heading: 'Playfair Display', serif;
+  --body: 'Open Sans', sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--body);
+  background-color: var(--background);
+  color: var(--text);
+  line-height: 1.6;
+  padding-bottom: 2rem;
+}
+
+/* Header */
+header {
+  background: linear-gradient(to right, #0ea5e9, #38bdf8);
+  color: white;
+  text-align: center;
+  padding: 4rem 2rem;
+  position: relative;
+}
+
+.profile-picture {
+  width: 120px;
+  height: 120px;
+  background-color: white;
+  border-radius: 50%;
+  margin: 0 auto 1rem;
+  background-image: url('your-image.jpg'); /* Replace with actual image */
+  background-size: cover;
+  background-position: center;
+  border: 4px solid #fff;
+}
+
+header h1 {
+  font-family: var(--heading);
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+}
+
+header p {
+  font-size: 1.2rem;
+}
+
+/* Sections */
+.section, section {
+  padding: 3rem 2rem;
+  max-width: 1000px;
+  margin: auto;
+}
+
+section h2 {
+  font-family: var(--heading);
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  color: var(--primary);
+  text-align: center;
+}
+
+section p {
+  margin-bottom: 1rem;
+}
+
+/* Skills */
+#skills p {
+  font-size: 1rem;
+  padding-left: 1rem;
+}
+
+/* Education Table */
+.edu table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+}
+
+.edu th, .edu td {
+  border: 1px solid #ccc;
+  padding: 0.75rem;
+  text-align: center;
+}
+
+.edu th {
+  background-color: var(--accent);
+}
+
+/* Projects */
+.projects {
+  background-color: #fff;
+  border: 1px solid #ddd;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+}
+
+.projects h3 {
+  color: var(--primary);
+  margin-bottom: 0.5rem;
+}
+
+.projects a {
+  display: inline-block;
+  margin-top: 0.5rem;
+  color: white;
+  background-color: var(--primary);
+  padding: 0.5rem 1rem;
+  border-radius: 5px;
+  text-decoration: none;
+  transition: background0.3s ease;
+}
+
+.projects a:hover {
+  background-color: #0284c7;
+}
+
+/* Contact */
+#contact table {
+  width: 100%;
+  margin-top: 1rem;
+  border-collapse: collapse;
+}
+
+#contact td {
+  padding: 0.75rem;
+  border: 1px solid #ccc;
+}
+
+#contact a {
+  color: var(--primary);
+  text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  header h1 {
+    font-size: 2rem;
+  }
+
+  section h2 {
+    font-size: 1.5rem;
+  }
+
+  .projects {
+    padding: 1rem;
+  }
+}
